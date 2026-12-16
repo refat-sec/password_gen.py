@@ -12,6 +12,7 @@ A lightweight Python utility that generates strong, randomized passwords using u
 
 ## Usage
 1. Clone or download the repository:
+   ```bash
    git clone [https://github.com/refat-sec/password-generator.git](https://github.com/refat-sec/password-generator.git)
    cd password-generator
 
